@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "title": "Portfolio Website",
+    "description": "My full-stack portfolio project",
+    "link": "#",
+    "image": "project1.png"
+  },
+  {
+    "id": 2,
+    "title": "Todo App",
+    "description": "Simple todo app",
+    "link": "#",
+    "image": "project2.png"
+  }
+]

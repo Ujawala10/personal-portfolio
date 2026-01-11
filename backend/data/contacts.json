@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "name": "John Doe",
+    "email": "john@example.com",
+    "message": "Hello! Testing contact form.",
+    "date": "2026-01-11T14:29:50.928Z"
+  },
+  {
+    "id": 2,
+    "name": "Chandan Kumar",
+    "email": "chandankumar201209@gmail.com",
+    "message": "Need to talk",
+    "date": "2026-01-11T14:38:09.330Z"
+  }
+]
